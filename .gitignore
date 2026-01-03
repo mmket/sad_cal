@@ -1,0 +1,39 @@
+################################
+# Verilog / SystemVerilog waves
+################################
+*.vcd
+*.vpd
+*.fst
+*.wlf
+*.fsdb
+
+################################
+# Simulation / build outputs
+################################
+*.vvp
+*.out
+*.log
+*.tmp
+*.dmp
+
+################################
+# Tool-specific
+################################
+# ModelSim / Questa
+work/
+transcript
+vsim.wlf
+
+# Icarus Verilog
+a.out
+
+# Verilator
+obj_dir/
+
+################################
+# Editor / OS
+################################
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
